@@ -2,7 +2,7 @@ import { chmodSync, mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const line =
-  "You survived the seating chart, your uncle's speech, the DJ playing your ex's song, and a best man asleep in the cake. Restart required; the photographer wants you back at the altar.";
+  "Mon the goldfish watched me. Tue I fed him. Wed he watched the door. Thu a bigger bowl. Fri he took my chair. Sat he read my mail. Sun his note: restart required.";
 
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 if (line.length > 199) throw new Error("entry line exceeds 199 characters");
